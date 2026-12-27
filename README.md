@@ -42,4 +42,4 @@ A dictation indicator that becomes the key window risks taking focus from the de
 
 The frame is calculated in global screen coordinates. Using only the screen width would place a panel on the wrong monitor when an external display sits to the left of the primary display. [Four geometry tests](Tests/NotchKitTests/LayoutTests.swift) cover this case, expansion, a small display and a display without a notch. They do not test physical hardware. Call show again after a display change. The demo does not track those changes.
 
-Independent educational implementation by Manuel Rizzo. [Hearly product demo](https://github.com/Rizzo567/hearly) · MIT
+Independent educational implementation by Manuel Rizzo. [Hearly design notes](https://github.com/Rizzo567/hearly) · MIT
